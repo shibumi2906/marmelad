@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Фруктовый мармелад на пектине. Подарочные коробки и наборы для детских праздников в Санкт-Петербурге.">
+  <meta name="theme-color" content="#eaf3ff">
+  <title>Мишки и звёзды — мармеладная мастерская</title>
+  <link rel="stylesheet" href="marmalade.css">
+  <script src="marmalade.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.8 3.9 18.5 20c-.2 1.1-.8 1.4-1.7.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.3l-11.5 7.2-5-1.6c-1-.3-1.1-1 .2-1.5l19.5-7.5c.9-.3 1.5.2 1.1 1.1Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.25"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 4v15m-5-5 5 5 5-5"/></symbol>
+    <symbol id="bear" viewBox="0 0 48 48"><path fill="currentColor" d="M14 17a6 6 0 1 1 2-8 16 16 0 0 1 16 0 6 6 0 1 1 2 8c2 2 3 5 3 8 0 7-5 12-13 12S11 32 11 25c0-3 1-6 3-8Z"/><g fill="#fff"><circle cx="19.5" cy="22" r="1.5"/><circle cx="28.5" cy="22" r="1.5"/><path d="M21 27c0-2 6-2 6 0 0 1.5-1.8 2.6-3 2.6s-3-1.1-3-2.6Z"/></g></symbol>
+    <symbol id="dino" viewBox="0 0 48 48"><path fill="currentColor" d="M3 29c5 1 8 0 12-4 1-2 2-4 6-4 2 0 4 1 6 2l2-8c1-5 4-8 8-8 5 0 8 2 8 6 0 3-2 5-6 5h-3l-1 7c0 4-2 6-5 8v5h-5l-1-4h-6l-1 4h-5v-6c-5 1-8 0-9-3Z"/><circle fill="#fff" cx="38" cy="12" r="1.5"/></symbol>
+    <symbol id="star" viewBox="0 0 48 48"><path fill="currentColor" d="M21.6 8.5a2.7 2.7 0 0 1 4.8 0l4.1 8.2 9.1 1.3a2.7 2.7 0 0 1 1.5 4.6l-6.6 6.4 1.6 9.1a2.7 2.7 0 0 1-3.9 2.8L24 36.7l-8.2 4.2a2.7 2.7 0 0 1-3.9-2.8l1.6-9.1-6.6-6.4a2.7 2.7 0 0 1 1.5-4.6l9.1-1.3Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icon"><svg aria-hidden="true"><use href="#bear"/></svg></span>
+        <span>Мишки и звёзды<small>Мармеладная мастерская</small></span>
+      </a>
+      <nav aria-label="Навигация">
+        <a href="#catalog">Коробки</a>
+        <a href="#party">На праздник</a>
+        <a href="#faq">Доставка и состав</a>
+      </nav>
+      <a class="button button-small telegram-link" href="#telegram-placeholder"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg> <span class="desktop-label">Написать в </span>Telegram</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="location"><svg class="icon line-icon" aria-hidden="true"><use href="#pin"/></svg> Санкт-Петербург</p>
+          <h1 id="hero-title">Фруктовый<br>мармелад<br><em>в фигурках</em><span class="title-spark" aria-hidden="true">✦</span></h1>
+          <p class="intro">Клубничные мишки, яблочные динозавры и апельсиновые звёздочки. В коробках для подарков и детских праздников.</p>
+          <div class="hero-actions">
+            <a class="button telegram-link" href="#telegram-placeholder"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg> Написать в Telegram</a>
+            <a class="button button-outline" href="#catalog">Все цены <svg class="icon line-icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/marmalade/figures.webp" srcset="assets/marmalade/figures-small.webp 760w, assets/marmalade/figures.webp 1448w" sizes="(max-width: 760px) 94vw, (max-width: 1364px) 53vw, 690px" fetchpriority="high" width="1448" height="1086" alt="Клубничный мишка, яблочный динозавр и апельсиновая звёздочка крупным планом">
+          <a class="price-tag" href="#catalog"><span>Коробки от</span><strong>450 ₽</strong></a>
+          <span class="photo-spark" aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="flavors" aria-label="Вкусы мармелада">
+      <ul class="wrap flavor-list">
+        <li><span class="flavor-icon strawberry"><svg aria-hidden="true"><use href="#bear"/></svg></span><span><strong>Клубника</strong><small>Мишки</small></span></li>
+        <li><span class="flavor-icon apple"><svg aria-hidden="true"><use href="#dino"/></svg></span><span><strong>Яблоко</strong><small>Динозавры</small></span></li>
+        <li><span class="flavor-icon orange"><svg aria-hidden="true"><use href="#star"/></svg></span><span><strong>Апельсин</strong><small>Звёздочки</small></span></li>
+      </ul>
+    </div>
+
+    <section class="section wrap" id="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Коробки с мармеладом</h2>
+      <p class="section-intro">Выберите любимый вкус или попробуйте все три сразу.</p>
+      <div class="catalog-grid">
+        <article class="product">
+          <img src="assets/marmalade/figures-small.webp" width="760" height="570" loading="lazy" alt="Три фигурки мармелада на выбор">
+          <div class="product-copy">
+            <div class="product-heading"><h3>Один вкус</h3><strong class="product-price">450 ₽</strong></div>
+            <p><span class="weight">150 г</span> Клубника, яблоко или апельсин на выбор</p>
+          </div>
+        </article>
+        <article class="product">
+          <img src="assets/marmalade/assortment.webp" width="1448" height="1086" loading="lazy" alt="Открытая подарочная коробка с мармеладом трёх вкусов">
+          <div class="product-copy">
+            <div class="product-heading"><h3>Ассорти</h3><strong class="product-price">790 ₽</strong></div>
+            <p><span class="weight">300 г</span> Все три вкуса в одной коробке</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section party-section" id="party" aria-labelledby="party-title">
+      <div class="party">
+        <div class="party-copy">
+          <h2 id="party-title">Подарки гостям<br>на день рождения</h2>
+          <p>Соберём маленькие коробочки с фигурками для гостей детского праздника.</p>
+          <ul class="party-facts"><li>От 10 коробок</li><li>Готовим 3 дня</li></ul>
+          <a class="button telegram-link" href="#telegram-placeholder"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg> Написать в Telegram</a>
+        </div>
+        <img src="assets/marmalade/party.webp" width="1448" height="1086" loading="lazy" alt="Маленькие подарочные коробочки с фигурками, украшенные лентами">
+      </div>
+    </section>
+
+    <section class="wrap section faq" id="faq" aria-labelledby="faq-title">
+      <div><h2 id="faq-title">Перед заказом</h2><p class="section-intro">Состав, сроки и доставка по Санкт-Петербургу.</p></div>
+      <div class="faq-list">
+        <details open><summary>На чём вы делаете мармелад?</summary><p>Готовим фруктовый мармелад на пектине. Есть три вкуса: клубника, яблоко и апельсин.</p></details>
+        <details><summary>За сколько дней заказать к празднику?</summary><p>На набор для праздника нужно три дня. Принимаем заказы от 10 коробок.</p></details>
+        <details><summary>Как получить заказ?</summary><p>Самовывоз в Санкт-Петербурге бесплатный. Доставляем по городу, стоимость доставки зависит от адреса.</p></details>
+      </div>
+    </section>
+
+    <section class="order" aria-labelledby="order-title">
+      <div class="wrap order-inner">
+        <div><h2 id="order-title">Заказать мармелад</h2><p>Напишите, к какой дате нужен заказ и сколько коробок подготовить.</p></div>
+        <a class="button telegram-link" href="#telegram-placeholder"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg> Написать в Telegram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><span class="brand-icon"><svg aria-hidden="true"><use href="#bear"/></svg></span><span>Мишки и звёзды<small>Мармеладная мастерская</small></span></a>
+      <span>Санкт-Петербург</span>
+    </div>
+  </footer>
+
+  <dialog class="contact-dialog" id="telegram-placeholder" aria-labelledby="telegram-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="telegram-title">Заказ в Telegram</h2>
+    <p>Укажите дату и количество коробок.</p>
+    <p class="placeholder">[ссылка на Telegram]</p>
+  </dialog>
+</body>
+</html>
