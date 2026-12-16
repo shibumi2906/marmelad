@@ -169,6 +169,33 @@ details p { margin: 0 32px 17px 3px; color: var(--text); font-size: 16px; line-h
   .footer-inner { gap: 8px; }
   .footer-inner > span { font-size: 11px; }
 }
+
+@keyframes rise-in {
+  from { opacity: .6; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes settle-tag {
+  from { rotate: 7deg; translate: 0 6px; }
+  65% { rotate: -3deg; }
+  to { rotate: 0deg; translate: 0 0; }
+}
+
+@keyframes sparkle {
+  0%, 100% { scale: 1; rotate: 0deg; }
+  45% { scale: 1.32; rotate: 16deg; }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .hero h1, .hero .intro, .hero-media img, .is-revealed {
+    animation: rise-in 620ms cubic-bezier(.2, .7, .3, 1) both;
+  }
+  .hero .intro { animation-delay: 75ms; }
+  .hero-media img { animation-delay: 100ms; }
+  .price-tag { animation: settle-tag 650ms 140ms ease-out both; }
+  .photo-spark { animation: sparkle 850ms 380ms ease-in-out; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .button { transition: none; }
