@@ -171,29 +171,35 @@ details p { margin: 0 32px 17px 3px; color: var(--text); font-size: 16px; line-h
 }
 
 @keyframes rise-in {
-  from { opacity: .6; translate: 0 14px; }
+  from { opacity: .15; translate: 0 26px; }
   to { opacity: 1; translate: 0 0; }
 }
 
+@keyframes photo-in {
+  from { opacity: .25; scale: .96; }
+  to { opacity: 1; scale: 1; }
+}
+
 @keyframes settle-tag {
-  from { rotate: 7deg; translate: 0 6px; }
-  65% { rotate: -3deg; }
+  from { rotate: 12deg; translate: 0 26px; }
+  55% { rotate: -8deg; translate: 0 -8px; }
+  78% { rotate: 4deg; translate: 0 3px; }
   to { rotate: 0deg; translate: 0 0; }
 }
 
 @keyframes sparkle {
   0%, 100% { scale: 1; rotate: 0deg; }
-  45% { scale: 1.32; rotate: 16deg; }
+  45% { scale: 1.65; rotate: 38deg; }
 }
 
 @media screen and (prefers-reduced-motion: no-preference) {
-  .hero h1, .hero .intro, .hero-media img, .is-revealed {
-    animation: rise-in 620ms cubic-bezier(.2, .7, .3, 1) both;
+  .hero h1, .hero .intro, .is-revealed {
+    animation: rise-in 900ms cubic-bezier(.2, .7, .3, 1) both;
   }
-  .hero .intro { animation-delay: 75ms; }
-  .hero-media img { animation-delay: 100ms; }
-  .price-tag { animation: settle-tag 650ms 140ms ease-out both; }
-  .photo-spark { animation: sparkle 850ms 380ms ease-in-out; }
+  .hero .intro { animation-delay: 180ms; }
+  .hero-media img { animation: photo-in 1050ms 120ms ease-out both; }
+  .price-tag { animation: settle-tag 1100ms 240ms ease-out both; }
+  .photo-spark { animation: sparkle 1350ms 850ms ease-in-out 2; }
 }
 
 @media (prefers-reduced-motion: reduce) {
